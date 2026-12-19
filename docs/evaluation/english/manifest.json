@@ -1,0 +1,26 @@
+{
+  "language": "en",
+  "language_revision": "en-2026-12-18-r1",
+  "source_snapshot": "620aad472b595d4cb449",
+  "cases": 500,
+  "outcomes": {
+    "PASS": 331,
+    "FAIL": 23,
+    "BLOCKED": 146,
+    "NOT_RUN": 0,
+    "NOT_APPLICABLE": 0,
+    "SKIPPED": 0,
+    "ERROR": 0,
+    "INTERRUPTED": 0,
+    "INVALID": 0
+  },
+  "original_detail_sha256": "1f46fa29404dfc2f7d6932491aa142da0686888ff91a83d0d14c32d3d809d460",
+  "original_source_commit": "",
+  "original_definitions": "/source/pubmed/f6a4b0c8ff76ecb390e51e614b870385d3d09da3a267899401203b771daf7185/MedResearch_3_Benchmark_500.json",
+  "original_results": "/source/pubmed/5bab291d1f42cc8cd948c20b77439ddd7f34563fe29d6fbecd647ac0586e78ad/Results_500_Latest.json",
+  "source_url_base": "https://healthcare-cua-observatory.onrender.com",
+  "files": {
+    "tests.json": "8e252a8cec149d0efa301ddcc719fd51e094898aa5ebc6ea1556160f0138e3ab",
+    "complete-records.jsonl.gz": "9b3b37cf354c987429a9a4b33d81ee2e2460df4a0f443d0b26ccd0cea64828b7"
+  }
+}

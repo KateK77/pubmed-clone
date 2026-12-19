@@ -1,13 +1,18 @@
 # MedResearch 3.0
 
+## English evaluation records
+
+[Read the English test definitions, detailed results, historical attempts and evidence references](docs/evaluation/english/README.md). This version preserves the original test IDs, verdicts and screenshot evidence. Historical source artifacts remain archived for provenance.
+
+
 [![Tests](https://github.com/KateK77/pubmed-clone/actions/workflows/ci.yml/badge.svg)](https://github.com/KateK77/pubmed-clone/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-3.0.0-137566)](https://github.com/KateK77/pubmed-clone/tree/v3.0.0-r3)
 
 **Search biomedical literature. Keep your research organized. Export citations.**
 
-### [Open MedResearch — 在线使用](https://medresearch-cljd.onrender.com)
+### [Open MedResearch — Live website](https://medresearch-cljd.onrender.com)
 
-Search immediately, or create your own account to save articles and collections. No installation required. 打开网站即可检索；注册自己的账号后可以保存文献和收藏夹。
+Search immediately, or create your own account to save articles and collections. No installation required.
 
 ### Demo accounts
 
