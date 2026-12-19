@@ -23,6 +23,8 @@ def main():
     except ValueError:
         raise SystemExit("PORT must be a number between 1 and 65535.") from None
     call_command("migrate", interactive=False)
+    if settings.PUBLIC_DEMO:
+        call_command('seed_public_demo')
     if os.getenv("DJANGO_CACHE_TABLE"):
         call_command("createcachetable")
     os.chdir(Path(__file__).resolve().parent)

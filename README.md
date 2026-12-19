@@ -162,3 +162,7 @@ For manual validation, register with a password meeting the visible length rule 
 - Citations are plain-text renderings and bibliographic exports. Metadata availability determines which fields can be included. Dedicated selected-ID exports accept up to 200 PMIDs per request.
 - Search history shows the most recent 500 entries. The bundled limiter is process-local. A shared multi-process deployment needs centralized request pacing.
 - Clinical interpretation and treatment decisions are outside the prototype’s scope.
+
+## Public demo shortcut
+
+The live homepage and sign-in page offer **Enter Researcher demo**. The explicitly enabled `MR_PUBLIC_DEMO=1` showcase initializes the shared synthetic `portfolio_researcher` account once. Its public demo password is `MedResearch-Demo-2026!`; the shortcut uses the ordinary CSRF-protected login endpoint. Existing accounts, saved data and historical evaluations are preserved. Shared profile credentials cannot be edited; create your own account for a private synthetic workspace. Live literature remains sourced from NCBI.

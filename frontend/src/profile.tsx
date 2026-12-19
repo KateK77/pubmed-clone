@@ -1,3 +1,4 @@
+import { DemoEntry } from './demo-entry'
 import { useEffect, useState, type FormEvent } from 'react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { useLocation, useNavigate } from 'react-router-dom'
@@ -64,6 +65,7 @@ function AccountForm({ session, onAuthenticated }: { session: Session; onAuthent
   }
   return <>
     <PageTitle title={register ? 'Create an account' : 'Sign in'} />
+    {!register && <DemoEntry/>}
     <form key={register ? 'register' : 'login'} className="panel stack" onSubmit={submit} onChange={() => mutation.reset()}>
       <fieldset className="stack form-fields" disabled={mutation.isPending}>
       <label>Username<input name="username" autoComplete={register ? 'section-signup username' : 'username'} required maxLength={150} /></label>

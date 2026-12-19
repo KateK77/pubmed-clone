@@ -1,3 +1,4 @@
+import { DemoEntry } from './demo-entry'
 import { useEffect, useState, type FormEvent } from 'react'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { ArrowRight, ArrowUpRight, BookOpen, ListFilter, Plus, X } from 'lucide-react'
@@ -17,7 +18,7 @@ export function Home() {
       <p>Search PubMed, explore the evidence, and organize the publications that matter to your work.</p>
       <SearchBox large/><Link className="advanced-link" to="/advanced"><ListFilter size={17}/> Advanced search <ArrowRight size={15}/></Link>
     </div></section>
-    <div className="shell home-content"><section className="topics"><h2>Explore research topics</h2><div>
+    <div className="shell home-content"><DemoEntry/><section className="topics"><h2>Explore research topics</h2><div>
       {topics.map(term => <Link key={term} to={searchLink(term)} state={{record:true}}>{term}<ArrowUpRight size={14}/></Link>)}
     </div></section>
     <div className="home-grid"><section><div className="section-heading"><div className="section-icon"><BookOpen size={20}/></div><div><h2>Recently published reviews</h2><p>Systematic reviews from PubMed, ordered by publication date.</p></div></div>

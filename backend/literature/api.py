@@ -1,3 +1,4 @@
+from . import public_demo
 from django.conf import settings
 from django.contrib.auth import authenticate, get_user_model, login, logout, update_session_auth_hash
 from django.contrib.auth.password_validation import validate_password
@@ -152,7 +153,7 @@ def confirm_password(password, confirmation):
 @api_view(["GET"])
 def session(request):
     return Response({"user": person(request.user), "email_verification_required": settings.EMAIL_VERIFICATION_REQUIRED,
-                     "email_delivery_available": email_verification.available()})
+                     "email_delivery_available": email_verification.available(), "demo_accounts": public_demo.accounts()})
 
 
 @extend_schema(request=EmailCodeInput, responses={200: OpenApiTypes.OBJECT})
@@ -215,6 +216,8 @@ def account(request, action):
 @permission_classes([IsAuthenticated])
 def profile(request):
     user = request.user
+    if public_demo.is_shared(user):
+        return Response({'detail': 'Shared demo credentials are protected. Create your own synthetic account to edit a profile.'}, status=403)
     data = clean(ProfileInput, request.data)
     current = data.pop("current_password", "")
     password = data.pop("password", "")

@@ -97,3 +97,6 @@ FRONTEND_DIR = BASE_DIR.parent / "frontend" / "dist"
 SECURE_HSTS_SECONDS = int(os.getenv("DJANGO_HSTS_SECONDS", "0" if DEBUG else "3600"))
 SECURE_CONTENT_TYPE_NOSNIFF = True
 X_FRAME_OPTIONS = "DENY"
+
+# Explicit opt-in for the shared synthetic showcase.
+PUBLIC_DEMO = os.getenv('MR_PUBLIC_DEMO', '0') == '1'

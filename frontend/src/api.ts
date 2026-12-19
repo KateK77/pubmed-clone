@@ -7,7 +7,7 @@ export type Article = {
 }
 export type SearchResult = { count: number; accessible_count: number; results: Article[]; partial: boolean; translation: string }
 export type User = { id: number; username: string; email: string; first_name: string; last_name: string; email_verified?: boolean }
-export type Session = { user: User | null; email_verification_required?: boolean; email_delivery_available?: boolean }
+export type Session = { user: User | null; email_verification_required?: boolean; email_delivery_available?: boolean; demo_accounts?: {username:string;label:string;password:string}[] }
 export type Collection = { id: number; name: string; count: number }
 export type HistoryEntry = { id: number; query: string; sort: string; filters: Record<string, string>; created: string; count?: number }
 
