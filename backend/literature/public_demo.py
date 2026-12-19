@@ -1,7 +1,7 @@
 """Explicitly enabled shared synthetic research account."""
 from django.conf import settings
 from django.contrib.auth import get_user_model
-USERNAME = 'portfolio_researcher'
+USERNAME = 'public_demo_researcher'
 PASSWORD = 'MedResearch-Demo-2026!'
 GROUP = 'MedResearch public demonstration'
 

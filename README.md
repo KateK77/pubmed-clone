@@ -20,7 +20,7 @@ Use these accounts on **[MedResearch / PubMed](https://medresearch-cljd.onrender
 
 | Account | Username | Password |
 |---|---|---|
-| Research workspace | `portfolio_researcher` | `MedResearch-Demo-2026!` |
+| Research workspace | `public_demo_researcher` | `MedResearch-Demo-2026!` |
 | Separate reviewer workspace | `portfolio_reader` | `MedResearch-Demo-2026!` |
 
 Both are ordinary, non-admin accounts. Each account's saved research is shared with anyone using its published credentials; use test information only. Please leave the shared passwords unchanged. Create your own account for a personal library. These accounts use the normal account settings; shared-profile/password changes are not technically blocked.
@@ -165,4 +165,4 @@ For manual validation, register with a password meeting the visible length rule 
 
 ## Public demo shortcut
 
-The live homepage and sign-in page offer **Enter Researcher demo**. The explicitly enabled `MR_PUBLIC_DEMO=1` showcase initializes the shared synthetic `portfolio_researcher` account once. Its public demo password is `MedResearch-Demo-2026!`; the shortcut uses the ordinary CSRF-protected login endpoint. Existing accounts, saved data and historical evaluations are preserved. Shared profile credentials cannot be edited; create your own account for a private synthetic workspace. Live literature remains sourced from NCBI.
+The live homepage and sign-in page offer **Enter Researcher demo**. The explicitly enabled `MR_PUBLIC_DEMO=1` showcase initializes the shared synthetic `public_demo_researcher` account once. Its public demo password is `MedResearch-Demo-2026!`; the shortcut uses the ordinary CSRF-protected login endpoint. Existing accounts, saved data and historical evaluations are preserved. Shared profile credentials cannot be edited; create your own account for a private synthetic workspace. Live literature remains sourced from NCBI.
